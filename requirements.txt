@@ -1,0 +1,49 @@
+# RS-Tree Video Database
+# INT1418 – Multimedia Database Systems
+#
+# Không cần cài thêm thư viện bên ngoài.
+# Tất cả đều dùng Python standard library.
+#
+# Python >= 3.10 (dùng tuple[...] type hints)
+#
+# Để chạy demo (không GUI):
+#   python demo.py
+#
+# Để chạy GUI:
+#   python main.py
+#
+# Để chạy tests:
+#   python -m pytest tests/ -v
+#   hoặc
+#   python -m unittest discover tests/
+```
+
+---
+
+## ✅ Tổng kết toàn bộ project
+```
+Chạy demo (không GUI):      python demo.py
+Chạy GUI:                   python main.py
+Chạy tất cả tests:          python -m unittest discover tests/ -v
+Chạy test cụ thể:           python -m unittest tests.test_rtree -v
+```
+
+Thứ tự các file đã gửi:
+```
+ 1  data/segment_table.json
+ 2  data/sample_video_90frames.json
+ 3  core/__init__.py
+ 4  core/models.py
+ 5  core/rtree.py
+ 6  core/frame_segment_tree.py
+ 7  core/video_db.py
+ 8  gui/__init__.py
+ 9  gui/app.py
+10  gui/query_panel.py
+11  gui/tree_visualizer.py
+12  tests/test_rtree.py
+13  tests/test_queries.py
+14  tests/test_demo_90frames.py
+15  main.py
+16  demo.py
+17  requirements.txt

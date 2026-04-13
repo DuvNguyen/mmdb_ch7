@@ -1,0 +1,48 @@
+{
+  "videos": [
+    {
+      "vid_id": "dopeman_stakeout.mpg",
+      "framenum": 90,
+      "objects": [
+        {
+          "oid": "Denis Dopeman",
+          "fi_props": { "age": 56, "height": 186 },
+          "segments": [[10, 40], [60, 90]]
+        },
+        {
+          "oid": "Jane Shady",
+          "fi_props": { "age": 35, "height": 170 },
+          "segments": [[1, 50], [70, 90]]
+        },
+        {
+          "oid": "briefcase",
+          "fi_props": { "color": "black", "length": 40 },
+          "segments": [[1, 50]]
+        },
+        {
+          "oid": "dopeman_house",
+          "fi_props": { "address": "6717 Pimmit Drive", "type": "brick" },
+          "segments": [[1, 90]]
+        }
+      ],
+      "activities": [
+        {
+          "acid": "ExchangeObject",
+          "props": {
+            "Giver": "Jane Shady",
+            "Receiver": "Denis Dopeman",
+            "Item": "briefcase"
+          },
+          "segments": [[20, 40]]
+        },
+        {
+          "acid": "Seen",
+          "props": {
+            "Subject": "Denis Dopeman"
+          },
+          "segments": [[10, 40], [60, 90]]
+        }
+      ]
+    }
+  ]
+}

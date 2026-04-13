@@ -1,0 +1,50 @@
+{
+  "videos": [
+    {
+      "vid_id": "sample_90frames.mpg",
+      "framenum": 90,
+      "description": "Sample video for demo part (d) - 90 frames",
+      "objects": [
+        {
+          "oid": "PersonA",
+          "fi_props": { "age": 30, "height": 175, "shirtcolor": "red" },
+          "segments": [[0, 30], [50, 70]]
+        },
+        {
+          "oid": "PersonB",
+          "fi_props": { "age": 25, "height": 160, "shirtcolor": "blue" },
+          "segments": [[20, 60], [75, 90]]
+        },
+        {
+          "oid": "Car",
+          "fi_props": { "color": "black", "license_plate": "VA-ZZK7152" },
+          "segments": [[0, 45]]
+        },
+        {
+          "oid": "Building",
+          "fi_props": { "type": "warehouse", "color": "gray" },
+          "segments": [[0, 90]]
+        }
+      ],
+      "activities": [
+        {
+          "acid": "Meeting",
+          "props": {
+            "PersonA": "PersonA",
+            "PersonB": "PersonB",
+            "Location": "parking_lot"
+          },
+          "segments": [[20, 30]]
+        },
+        {
+          "acid": "CarDriving",
+          "props": {
+            "Driver": "PersonA",
+            "Vehicle": "Car"
+          },
+          "segments": [[0, 20]]
+        }
+      ]
+    }
+  ]
+}
